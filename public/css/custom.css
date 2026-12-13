@@ -2497,6 +2497,10 @@ header.main-header .header-sticky.active{
     margin-bottom: 0;
 }
 
+.about-footer-content .footer-contact-details{
+    font-size: 0.75rem;
+}
+
 .footer-social-links ul{
     margin: 0;
     padding: 0;
